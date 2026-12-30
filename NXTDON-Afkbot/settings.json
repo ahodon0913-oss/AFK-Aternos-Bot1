@@ -1,13 +1,13 @@
 {
-  "name": "AFK Bot",
+  "name": "Fool AT",
   "bot-account": {
-    "username": "BOT01",
+    "username": "Fool AI",
     "password": "",
     "type": "offline"
   },
   "server": {
-    "ip": "afkbott.aternos.me",
-    "port": 63278,
+    "ip": "AhooKing.aternos.me:43116",
+    "port": 43116,
     "version": "",
     "try-creative": false
   },
